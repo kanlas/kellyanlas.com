@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelly Anlas Consulting | Technical partner and fractional CTO for founders</title>
+<meta name="description" content="Kelly Anlas is a technical partner and fractional CTO for founders, especially women and underrepresented founders. Turn your idea into a working MVP, or get senior engineering leadership and advisory once you have traction.">
+<meta name="theme-color" content="#0a3f43">
+<link rel="canonical" href="https://kellyanlas.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kelly Anlas Consulting">
+<meta property="og:title" content="Kelly Anlas | Technical partner and fractional CTO">
+<meta property="og:description" content="Not the CTO you'd expect. The technical partner you'll want. First builds, engineering leadership, and advisory.">
+<meta property="og:url" content="https://kellyanlas.com/">
+<meta property="og:image" content="https://kellyanlas.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<style>
+/* Kelly Anlas Consulting brand tokens (light theme) */
+:root {
+  --surface: #fbf8f3;
+  --surface-raised: #f2ece3;
+  --teal-deep: #0a3f43;
+  --ink-on-deep: #fbf8f3;
+  --ink: #1e1a24;
+  --ink-muted: #5a5463;
+  --teal: #0e6b70;
+  --on-teal: #fbf8f3;
+  --plum: #6a3fa0;
+  --plum-light: #bca2e6;
+  --teal-tint: #d6ecea;
+  --plum-tint: #e9e0f4;
+  --apricot: #f2a66b;
+  --line: #cfc5b8;
+  --border-control: #857b90;
+  --focus: var(--plum);
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
+  --radius-sm: 6px; --radius-md: 12px; --radius-lg: 20px; --radius-pill: 999px;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+}
+
+@font-face { font-family: "DM Sans"; src: url("assets/fonts/DMSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("assets/fonts/DMSans-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("assets/fonts/DMSans-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("assets/fonts/Fraunces-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("assets/fonts/Fraunces-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("assets/fonts/Fraunces-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: 400 16px/26px var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: var(--teal); text-underline-offset: 3px; }
+a:hover { color: var(--teal-deep); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+.on-deep :focus-visible { outline-color: var(--plum-light); }
+
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 var(--space-6); }
+.skip { position: absolute; left: var(--space-4); top: -60px; background: var(--surface); color: var(--ink); padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); z-index: 10; }
+.skip:focus { top: var(--space-4); }
+
+/* Type */
+.eyebrow { font: 600 12px/16px var(--font-sans); letter-spacing: 1.8px; text-transform: uppercase; color: var(--teal); margin: 0 0 var(--space-4); }
+.on-deep .eyebrow { color: #8fd6d1; }
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; }
+.display { font: 400 clamp(40px, 6.2vw, 64px)/1.06 var(--font-serif); letter-spacing: -1px; }
+.h2 { font: 500 clamp(26px, 3.4vw, 30px)/1.2 var(--font-serif); }
+.h3 { font: 600 20px/28px var(--font-sans); }
+.lede { font-size: 18px; line-height: 29px; max-width: 56ch; }
+.muted { color: var(--ink-muted); }
+.small { font-size: 14px; line-height: 22px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  font: 600 15px/20px var(--font-sans);
+  padding: 14px 24px; border-radius: var(--radius-md);
+  text-decoration: none; border: 1.5px solid transparent;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.btn-primary { background: var(--teal); color: var(--on-teal); }
+.btn-primary:hover { background: var(--teal-deep); color: var(--on-teal); }
+.btn-secondary { background: transparent; color: var(--ink); border-color: var(--border-control); }
+.btn-secondary:hover { background: var(--surface-raised); color: var(--ink); }
+.on-deep .btn-primary { background: var(--ink-on-deep); color: var(--teal-deep); }
+.on-deep .btn-primary:hover { background: var(--teal-tint); color: var(--teal-deep); }
+.on-deep .btn-secondary { color: var(--ink-on-deep); border-color: rgba(251,248,243,.55); }
+.on-deep .btn-secondary:hover { background: rgba(251,248,243,.1); color: var(--ink-on-deep); }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+
+/* Hero */
+.on-deep { background: var(--teal-deep); color: var(--ink-on-deep); }
+.on-deep a:not(.btn) { color: var(--ink-on-deep); }
+.hero { position: relative; overflow: hidden; }
+header.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); padding-top: var(--space-6); padding-bottom: var(--space-6); position: relative; z-index: 1; }
+.top .logo img { width: 200px; height: auto; }
+.top nav { display: flex; align-items: center; gap: var(--space-8); }
+.top nav a:not(.btn) { text-decoration: none; font-weight: 500; font-size: 15px; }
+.top nav a:not(.btn):hover { text-decoration: underline; }
+.top .btn { padding: 10px 18px; }
+.hero-body { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--space-8); align-items: center; padding-top: var(--space-16); padding-bottom: calc(var(--space-16) + var(--space-8)); }
+.hero-text { position: relative; z-index: 1; }
+.hero-body .display { max-width: 12em; }
+.hero-body .lede { margin: var(--space-6) 0 var(--space-8); color: #e8e2d9; }
+.hero-meta { margin-top: var(--space-8); color: #c9d6d4; }
+.dots { width: 100%; max-width: 420px; height: auto; justify-self: end; margin-right: -40px; }
+
+/* Sections */
+section { padding: calc(var(--space-12) + var(--space-8)) 0; }
+.section-head { max-width: 40em; margin-bottom: var(--space-12); }
+.rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
+
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); }
+.three .item { border-top: 2px solid var(--teal); padding-top: var(--space-4); }
+.three .item p { margin-top: var(--space-2); color: var(--ink); }
+
+.fit { display: grid; grid-template-columns: 1fr 1.2fr; gap: var(--space-12); align-items: start; }
+.fit .card { background: var(--surface-raised); border-radius: var(--radius-lg); padding: var(--space-8); }
+.dotlist { list-style: none; padding: 0; display: grid; gap: var(--space-4); }
+.dotlist li { position: relative; padding-left: var(--space-8); }
+.dotlist li::before { content: ""; position: absolute; left: 0; top: 9px; width: 10px; height: 10px; border-radius: var(--radius-pill); background: var(--plum); }
+.fit .note { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--line); }
+
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-16); align-items: start; }
+.about .copy { display: grid; gap: var(--space-4); max-width: 56ch; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); margin-top: var(--space-12); padding-top: var(--space-8); border-top: 1px solid var(--line); }
+.stat .num { font: 400 44px/50px var(--font-serif); letter-spacing: -.5px; color: var(--teal-deep); }
+.stat .label { margin-top: var(--space-1); color: var(--ink-muted); }
+
+.quote { background: var(--plum-tint); border-radius: var(--radius-lg); padding: var(--space-12) var(--space-12) var(--space-8); }
+.quote blockquote { font: italic 400 clamp(20px, 2.6vw, 24px)/1.42 var(--font-serif); max-width: 34em; }
+.quote figcaption { margin-top: var(--space-6); font-weight: 600; font-size: 14px; }
+.quote figcaption span { font-weight: 400; }
+
+.pair { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+.tracks { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); }
+.track { background: var(--surface-raised); border-radius: var(--radius-lg); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-4); }
+.track .eyebrow { margin: 0; }
+.track h3 { font: 500 28px/34px var(--font-serif); }
+.track .how { font-size: 15px; }
+.track .dotlist { margin-top: var(--space-2); }
+.track .proof { margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--line); color: var(--ink-muted); font-size: 14px; line-height: 22px; }
+.tracks-note { margin-top: var(--space-6); max-width: 62ch; }
+.steps { margin-top: var(--space-12); display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); list-style: none; padding: 0; counter-reset: step; }
+.steps li { counter-increment: step; border-top: 2px solid var(--teal); padding-top: var(--space-4); }
+.steps li::before { content: counter(step); display: block; font: 400 32px/36px var(--font-serif); color: var(--teal-deep); margin-bottom: var(--space-1); }
+.steps-cta { margin-top: var(--space-8); }
+.steps strong { display: block; font-weight: 600; }
+.steps span { color: var(--ink-muted); }
+.photo { margin-top: var(--space-8); max-width: 380px; }
+.photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 30%; border-radius: var(--radius-lg); }
+.recent { margin-top: var(--space-12); padding-top: var(--space-8); border-top: 1px solid var(--line); }
+.recent ul { list-style: none; padding: 0; margin: var(--space-4) 0 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--space-12); }
+.recent li { padding: var(--space-4) 0; border-bottom: 1px solid var(--line); }
+.recent li strong { display: block; font-weight: 600; }
+.recent li span { color: var(--ink-muted); }
+.quote .second { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid rgba(106,63,160,.25); }
+.quote .second blockquote { font-size: clamp(18px, 2.2vw, 20px); }
+.pair .card { background: var(--surface-raised); border-radius: var(--radius-lg); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-3); }
+.pair .card .link { margin-top: auto; padding-top: var(--space-4); font-weight: 600; }
+
+/* Closing band + footer */
+.closing { padding: calc(var(--space-16) + var(--space-8)) 0 var(--space-12); }
+.closing .h2 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.12; font-weight: 400; letter-spacing: -.5px; max-width: 16em; }
+.closing .h2 .end { color: var(--plum-light); }
+.closing p { margin: var(--space-4) 0 var(--space-8); max-width: 52ch; color: #e8e2d9; }
+.footer { margin-top: var(--space-16); padding-top: var(--space-6); border-top: 1px solid rgba(251,248,243,.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); color: #c9d6d4; }
+.footer nav { display: flex; gap: var(--space-6); }
+.footer a { color: var(--ink-on-deep); }
+
+@media (max-width: 860px) {
+  .top nav a:not(.btn) { display: none; }
+  .top .logo img { width: 170px; }
+  .three, .tracks, .steps, .about, .pair, .stats, .recent ul { grid-template-columns: 1fr; }
+  .about { gap: var(--space-8); }
+  .quote { padding: var(--space-8) var(--space-6) var(--space-6); }
+  .hero-body { grid-template-columns: 1fr; }
+  .dots { position: absolute; width: 300px; right: -110px; bottom: -80px; margin: 0; opacity: .85; }
+  .hero-body { padding-top: var(--space-12); padding-bottom: var(--space-16); }
+  .hero-body { position: relative; }
+  section { padding: var(--space-16) 0; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Kelly Anlas Consulting",
+  "url": "https://kellyanlas.com/",
+  "description": "Technical partner and fractional CTO for founders: first builds, engineering leadership, and advisory.",
+  "email": "kelly@kellyanlas.com",
+  "founder": {
+    "@type": "Person",
+    "name": "Kelly Anlas",
+    "jobTitle": "Fractional CTO",
+    "sameAs": ["https://www.linkedin.com/in/kellyanlas", "https://kellyanlas.substack.com/"]
+  }
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero on-deep">
+  
+
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="#top" aria-label="Kelly Anlas Consulting, home"><img src="assets/wordmark-reversed.svg" alt="Kelly Anlas Consulting" width="200" height="51"></a>
+      <nav aria-label="Main">
+        <a href="#work">Services</a>
+        <a href="#about">About</a>
+        <a href="#writing">Writing</a>
+        <a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a>
+      </nav>
+    </header>
+
+    <div class="hero-body" id="top">
+      <div class="hero-text">
+      <p class="eyebrow">Technical partner &middot; Fractional CTO</p>
+      <h1 class="display">Not the CTO you&rsquo;d expect. The technical partner you&rsquo;ll want.</h1>
+      <p class="lede">I&rsquo;m a founder, fractional CTO, and new mom with 12+ years leading engineering at Paxos, Twitter, and Stash. I partner with founders, especially women and underrepresented founders, to turn an idea into a working MVP, or to steady a company that&rsquo;s already moving.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a>
+        <a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">Email me</a>
+      </div>
+      <p class="hero-meta small">Kelly Anlas Consulting &middot; New Jersey &middot; Working with founders everywhere</p>
+      </div>
+      <svg class="dots" viewBox="0 0 520 520" aria-hidden="true" focusable="false">
+    <circle cx="300" cy="230" r="190" fill="#0e6b70"/>
+    <circle cx="120" cy="380" r="64" fill="#bca2e6"/>
+    <rect x="360" y="400" width="140" height="56" rx="28" fill="#0e6b70"/>
+    <circle cx="448" cy="92" r="22" fill="#f2a66b"/>
+  </svg>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2 class="h2" id="work-h">Two ways to work together</h2>
+        <p class="muted" style="margin-top:var(--space-3)">Senior technical judgment, without the full-time hire.</p>
+      </div>
+      <div class="tracks">
+        <article class="track">
+          <p class="eyebrow">Earliest stage</p>
+          <h3>From your vision to a working MVP</h3>
+          <p>You have the vision, maybe 20% of a plan, and no technical co-founder. I take what&rsquo;s in your head and turn it into a working product: scope it, make the security and tradeoff calls, build it alongside you, and hire your first engineers.</p>
+          <p class="how"><strong>How we&rsquo;d work:</strong> a scoped MVP build or a fractional CTO retainer.</p>
+          <ul class="dotlist">
+            <li>You have a clear vision, but it lives in your head, not yet in a product.</li>
+            <li>You have product or business traction but no technical co-founder or CTO.</li>
+            <li>You want someone who can hire, build, and stabilize your development procedures.</li>
+          </ul>
+          <p class="proof">Bowlyn: MVP in under two months, beta-ready six months early. Resilian: MVP in about three months, then five more building it out.</p>
+        </article>
+        <article class="track">
+          <p class="eyebrow">Funded or with traction</p>
+          <h3>Lead and advise engineering</h3>
+          <p>Engineering has outgrown how it was set up, or leadership needs a senior outside view. I step in as fractional technical leadership, or advise your team on retention, prioritization, skills assessment, security questionnaires, and engineer or vendor transitions.</p>
+          <p class="how"><strong>How we&rsquo;d work:</strong> embedded fractional leadership or ongoing advisory.</p>
+          <ul class="dotlist">
+            <li>You&rsquo;re funded or have traction, and engineering is the bottleneck.</li>
+            <li>You need senior engineering and product leadership, but not a full-time executive yet.</li>
+            <li>You want a clear-eyed second opinion before a big hire, launch, or transition.</li>
+          </ul>
+          <p class="proof">Led three teams and 20 people at Paxos. Advisor to the C-suite of a $200M+ company.</p>
+        </article>
+      </div>
+      <p class="tracks-note small muted">I love working with fellow mothers, and I always make an exception for an awesome human. Fractional engagements are monthly, with a three-month minimum; project work and speaking on request.</p>
+
+      <ol class="steps" aria-label="How it works">
+        <li><strong>Book a call</strong><span>Tell me about your company and what you need.</span></li>
+        <li><strong>I scope it</strong><span>I recommend a shape (build, retainer, or advisory) and send scope and rates.</span></li>
+        <li><strong>We start</strong><span>I join your team and work alongside you from the first week.</span></li>
+      </ol>
+      <div class="btn-row steps-cta"><a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a><a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">Email me</a></div>
+
+      <div class="recent">
+        <p class="eyebrow">Recent client work</p>
+        <p class="muted">Paid engagements. Client names are withheld where confidential.</p>
+        <ul>
+          <li><strong>Healthtech B2B SaaS (Bowlyn)</strong><span>Fractional CTO. MVP delivered in under two months.</span></li>
+          <li><strong>B2B SaaS and services company, $200M+ in revenue</strong><span>Engineering and product advisor to the C-suite.</span></li>
+          <li><strong>Small business</strong><span>Redesigned a client intake process, cutting processing time from hours a week to minutes and reducing subscription costs by hundreds of dollars.</span></li>
+          <li><strong>Advisory for other clients</strong><span>Scoped and built a pre-MVP product, managed engineer and vendor handoffs, and guided early-stage product decisions.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 class="h2" id="about-h">I&rsquo;ve seen what success looks like at start-ups, scale-ups, and enterprise.</h2>
+          <figure class="photo"><img src="assets/kelly.jpg" alt="Kelly Anlas smiling over her shoulder in a map-print scarf" width="380" height="475" loading="lazy"></figure>
+        </div>
+        <div class="copy">
+          <p>With 12+ years building and leading teams, I was most recently an engineering leader at Paxos, and before that at Twitter, Stash, and Clearpool Group (acquired by BMO), leading teams through complex, high-stakes technical delivery.</p>
+          <p>I&rsquo;m also a founder. As sole technical co-founder of Resilian, I took the vision from my co-founder&rsquo;s head to a working MVP in about three months, then spent five more building out the full platform. It now runs executive crisis exercises for global pharma and luxury-goods leaders and powers a consulting practice. I know your side of the table.</p>
+          <p>Outside of work, I spent years as a volunteer instructor with Girls Who Code and as part of the NYC leadership team for Women Who Code. I care about who&rsquo;s in the room and how you build as much as what gets built.</p>
+          <p>Nowadays I&rsquo;m a founder, fractional CTO, and new mom, trying to do all three well.</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">2 months</div><div class="label">to deliver Bowlyn&rsquo;s MVP, beta-ready six months ahead of target</div></div>
+        <div class="stat"><div class="num">3 months</div><div class="label">from idea to MVP at Resilian, then five more months building it out</div></div>
+        <div class="stat"><div class="num">$500M</div><div class="label">in volume processed by the stablecoin flows I launched at Paxos</div></div>
+        <div class="stat"><div class="num">14 to 1</div><div class="label">Sev1 and Sev2 trading incidents, two quarters apart</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Client testimonial" style="padding-top:0">
+    <div class="wrap">
+      <figure class="quote">
+        <blockquote>
+          &ldquo;Kelly brings deep technical expertise and takes the time to understand our industry and what we&rsquo;re trying to solve. She&rsquo;s invested in Bowlyn and in me as a founder, and I feel that in how she shows up and thinks through decisions with me. I couldn&rsquo;t imagine doing this without her.&rdquo;
+        </blockquote>
+        <figcaption>Megan <span>&middot; Founder, Bowlyn</span></figcaption>
+        <div class="second">
+          <blockquote>&ldquo;[Kelly is capable of] executing on a 20% baked plan.&rdquo;</blockquote>
+          <figcaption>Elsie <span>&middot; Co-founder, Resilian</span></figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="writing" aria-labelledby="also-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Also</p>
+        <h2 class="h2" id="also-h">What I&rsquo;m building and writing</h2>
+      </div>
+      <div class="three">
+        <div class="item">
+          <h3 class="h3">Resilian</h3>
+          <p>Crisis simulation that turns continuity plans into muscle memory. I&rsquo;m the technical co-founder. <a href="https://www.resilian.co">Explore Resilian</a></p>
+        </div>
+        <div class="item">
+          <h3 class="h3">teda.video</h3>
+          <p>Breakout-room matching, so every round brings someone new. In paid beta. <a href="https://teda.video">Try teda.video</a></p>
+        </div>
+        <div class="item">
+          <h3 class="h3">Substack</h3>
+          <p><strong>Business, Baby &amp; Sometimes Bravo:</strong> building a startup and a life at the same time. <a href="https://kellyanlas.substack.com/">Read on Substack</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="on-deep">
+  <div class="wrap">
+    <div class="closing">
+      <p class="eyebrow">Work with me</p>
+      <h2 class="h2">Tell me about your company<span class="end">.</span></h2>
+      <p>Share a few lines about what you&rsquo;re building, or where engineering feels stuck. I&rsquo;ll reply with current availability and rates.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a>
+        <a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">kelly@kellyanlas.com</a>
+      </div>
+      <footer class="footer small">
+        <span>&copy; 2026 Kelly Anlas Consulting &middot; The technical partner you&rsquo;ll want</span>
+        <nav aria-label="Footer">
+          <a href="https://www.linkedin.com/in/kellyanlas">LinkedIn</a>
+          <a href="https://kellyanlas.substack.com/">Substack</a>
+          <a href="mailto:kelly@kellyanlas.com">Email</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
