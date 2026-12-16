@@ -160,12 +160,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
 .track .phases li::before { content: counter(phase); position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: var(--radius-pill); background: var(--teal-deep); color: #fff; font: 600 12px/22px var(--font-sans); text-align: center; }
 .track .proof { margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--line); color: var(--ink-muted); font-size: 14px; line-height: 22px; }
 .tracks-note { margin-top: var(--space-6); max-width: 62ch; }
-.steps { margin-top: var(--space-12); display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); list-style: none; padding: 0; counter-reset: step; }
-.steps li { counter-increment: step; border-top: 2px solid var(--teal); padding-top: var(--space-4); }
-.steps li::before { content: counter(step); display: block; font: 400 32px/36px var(--font-serif); color: var(--teal-deep); margin-bottom: var(--space-1); }
 .steps-cta { margin-top: var(--space-8); }
-.steps strong { display: block; font-weight: 600; }
-.steps span { color: var(--ink-muted); }
 .photo { margin-top: var(--space-8); max-width: 380px; }
 .photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 30%; border-radius: var(--radius-lg); }
 .recent { margin-top: var(--space-12); padding-top: var(--space-8); border-top: 1px solid var(--line); }
@@ -190,7 +185,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
 @media (max-width: 860px) {
   .top nav a:not(.btn) { display: none; }
   .top .logo img { width: 170px; }
-  .three, .tracks, .steps, .about, .pair, .stats, .recent ul { grid-template-columns: 1fr; }
+  .three, .tracks, .about, .pair, .stats, .recent ul { grid-template-columns: 1fr; }
   .about { gap: var(--space-8); }
   .quote { padding: var(--space-8) var(--space-6) var(--space-6); }
   .hero-body { grid-template-columns: 1fr; }
@@ -304,12 +299,6 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
         </article>
       </div>
 
-      <p class="eyebrow" style="margin-top:var(--space-12)">Getting started</p>
-      <ol class="steps" style="margin-top:var(--space-4)" aria-label="Getting started">
-        <li><strong>Book a call</strong><span>Tell me about your business and what you need.</span></li>
-        <li><strong>I scope it</strong><span>I recommend where to start and send scope and pricing.</span></li>
-        <li><strong>We start</strong><span>I work alongside you from the first week.</span></li>
-      </ol>
       <div class="btn-row steps-cta"><a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a><a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">Email me</a></div>
     </div>
   </section>
