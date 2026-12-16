@@ -156,6 +156,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
 .track .how { font-size: 15px; }
 .track .dotlist { margin-top: var(--space-2); }
 .track .proof { margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--line); color: var(--ink-muted); font-size: 14px; line-height: 22px; }
+@media (min-width: 861px) { .track .proof { min-height: 92px; box-sizing: border-box; } }
 .tracks-note { margin-top: var(--space-6); max-width: 62ch; }
 .plan { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); counter-reset: plan; }
 .plan li { counter-increment: plan; border-top: 2px solid var(--teal); padding-top: var(--space-4); }
@@ -266,28 +267,28 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
       </div>
       <div class="tracks">
         <article class="track">
-          <p class="eyebrow">For established businesses and SaaS founders</p>
+          <p class="eyebrow">For SaaS founders and established businesses</p>
           <h3>Technical partner</h3>
+          <p>I turn what you need into real requirements, then build it or lead the engineers who do.</p>
           <p class="how"><strong>Sounds like you?</strong></p>
           <ul class="dotlist">
-            <li>You have a vision, but no MVP.</li>
-            <li>You have a prototype but need the real thing.</li>
+            <li>You have a prototype or a vision, but need the real thing.</li>
             <li>You&rsquo;ve paid contract engineers but you&rsquo;re no closer to putting something sellable in front of customers.</li>
-            <li>You spend hours matching, scheduling or chasing people by hand, and the context lives in spreadsheets, inboxes and your head.</li>
+            <li>Your business runs on matching, scheduling and chasing people by hand, and the context lives in your head.</li>
           </ul>
+          <p class="how"><strong>How it works:</strong> about 90 days, for a fixed fee. <a href="#how">Details below.</a></p>
           <p class="proof">Technical co-founder of Resilian, which runs executive crisis exercises, and builder of teda.video, a video platform that matches people into breakout rooms.</p>
         </article>
         <article class="track">
-          <p class="eyebrow">For software teams with coordination or context-heavy problems</p>
+          <p class="eyebrow">For software teams</p>
           <h3>Engineering adviser</h3>
+          <p>I help your engineering run well: priorities, hiring and process.</p>
           <p class="how"><strong>Sounds like you?</strong></p>
           <ul class="dotlist">
             <li>Engineering has outgrown how it was first set up.</li>
             <li>Priorities keep shifting and it&rsquo;s hard to say what comes first.</li>
-            <li>Your product deals with coordination, or with lots of context spread across people and sources.</li>
             <li>You&rsquo;re hiring, or your process needs tightening.</li>
           </ul>
-          <p>For software teams building for established businesses and SaaS founders, I help their engineering run well: priorities, hiring and processes.</p>
           <p class="how"><strong>How it works:</strong> ongoing advice, a few hours a month or more.</p>
           <p class="proof">Over 12 years leading engineering teams in fintech.</p>
         </article>
