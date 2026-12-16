@@ -155,6 +155,9 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
 .track h3 { font: 500 28px/34px var(--font-serif); }
 .track .how { font-size: 15px; }
 .track .dotlist { margin-top: var(--space-2); }
+.track .phases { list-style: none; padding: 0; display: grid; gap: var(--space-3); counter-reset: phase; }
+.track .phases li { counter-increment: phase; position: relative; padding-left: var(--space-8); font-size: 15px; line-height: 24px; }
+.track .phases li::before { content: counter(phase); position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: var(--radius-pill); background: var(--teal-deep); color: #fff; font: 600 12px/22px var(--font-sans); text-align: center; }
 .track .proof { margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--line); color: var(--ink-muted); font-size: 14px; line-height: 22px; }
 .tracks-note { margin-top: var(--space-6); max-width: 62ch; }
 .steps { margin-top: var(--space-12); display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-8); list-style: none; padding: 0; counter-reset: step; }
@@ -278,6 +281,13 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
           </ul>
           <p>I turn what you need into real requirements, then build it myself or lead the engineers who do, starting with the smallest version that works. For businesses, we start by mapping how work moves between your people, clients and tools, and where it gets stuck.</p>
           <p class="how"><strong>How we&rsquo;d work:</strong> mapping first, then I lead the fix with you.</p>
+          <p class="how"><strong>How it works</strong></p>
+          <p class="how" style="margin-top:calc(var(--space-2)*-1)">Usually 90 days, for a fixed fee decided upfront based on the complexity.</p>
+          <ol class="phases">
+            <li><strong>First 30 days, understand:</strong> I learn your business until I can describe it as well as you can.</li>
+            <li><strong>Next 30 days, spec:</strong> I turn that into real requirements and what done looks like, and get quotes if outside engineers make sense.</li>
+            <li><strong>Last 30 days, build and hand over:</strong> I build it or lead the build to delivery, then hand it over so you can run it without me, or we choose to continue.</li>
+          </ol>
           <p class="proof">Technical co-founder of Resilian, and creator of teda.video, a video platform that matches people into breakout rooms.</p>
         </article>
         <article class="track">
