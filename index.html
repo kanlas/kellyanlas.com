@@ -187,6 +187,18 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
 .ways .price .from { display: block; color: var(--ink-muted); font-size: 14px; line-height: 22px; }
 .ways .price strong { display: block; font: 500 24px/30px var(--font-serif); color: var(--teal-deep); }
 .ways .price .plus { display: block; color: var(--ink-muted); font-size: 14px; line-height: 22px; }
+.ways { text-wrap: pretty; }
+.ways .track > p:not(.num):not(.price) { line-height: 24px; }
+.ways .dotlist { gap: var(--space-3); }
+.ways .dotlist li { font-size: 15px; line-height: 23px; padding-left: var(--space-6); }
+.ways .dotlist li::before { top: 7px; width: 8px; height: 8px; }
+.ways .price { min-height: 90px; }
+@supports (grid-template-rows: subgrid) {
+  .tracks.ways { grid-template-rows: repeat(5, auto); }
+  .ways .track { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: var(--space-4); }
+  .ways .track .dotlist { align-self: start; margin-top: 0; }
+  .ways .price { margin-top: 0; min-height: 0; }
+}
 
 /* Closing band + footer */
 .closing { padding: calc(var(--space-16) + var(--space-8)) 0 var(--space-12); }
