@@ -200,11 +200,17 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
   .ways .price { margin-top: 0; min-height: 0; }
 }
 
+.packages-head { margin-top: var(--space-16); margin-bottom: var(--space-8); max-width: 40em; }
+.packages .track.plum { background: var(--plum-tint); }
+.packages .pprice { font: 500 24px/30px var(--font-serif); color: var(--teal-deep); }
+.packages .punit { color: var(--ink-muted); font-size: 14px; line-height: 22px; margin-top: calc(-1 * var(--space-3)); }
+
 /* Closing band + footer */
 .closing { padding: calc(var(--space-16) + var(--space-8)) 0 var(--space-12); }
 .closing .h2 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.12; font-weight: 400; letter-spacing: -.5px; max-width: 16em; }
 .closing .h2 .end { color: var(--plum-light); }
 .closing p { margin: var(--space-4) 0 var(--space-8); max-width: 52ch; color: #e8e2d9; }
+.closing p.avail { margin-top: calc(-1 * var(--space-4)); font-weight: 600; color: #8fd6d1; }
 .footer { margin-top: var(--space-16); padding-top: var(--space-6); border-top: 1px solid rgba(251,248,243,.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); color: #c9d6d4; }
 .footer nav { display: flex; gap: var(--space-6); }
 .footer a { color: var(--ink-on-deep); }
@@ -289,7 +295,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
       <div class="two">
         <div class="item">
           <h3 class="h3">Founders</h3>
-          <p>I help you turn your idea into a first version customers can use, and get it in front of them.</p>
+          <p>I build your product with you and get it in front of customers.</p>
         </div>
         <div class="item">
           <h3 class="h3">Established businesses</h3>
@@ -310,11 +316,11 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
         <article class="track">
           <p class="num" aria-hidden="true">1</p>
           <h3>Retainer</h3>
-          <p>From weekly advisory sessions to an embedded fractional CTO driving tech for you.</p>
+          <p>An embedded technical partner driving the tech for you, or a lighter advisory package.</p>
           <ul class="dotlist">
-            <li>Around 5 hours a month of technical advice, decision guidance and oversight of your development work if you want it</li>
-            <li>Weekly or biweekly sessions, plus messages in between</li>
-            <li>Need more? I can embed with your team as your fractional CTO</li>
+            <li>Embedded technical partner: an estimated 10 to 25 hours a month</li>
+            <li>Advisory: up to 6 hours a month, in weekly or biweekly sessions plus messages in between</li>
+            <li>Your retainer hours can go toward building, too, not just advice</li>
           </ul>
           <p class="price"><span class="from">Starts at</span><strong>$1,500 a month</strong></p>
         </article>
@@ -323,9 +329,10 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
           <h3>Project</h3>
           <p>Spec work first, then working software built for one fixed fee.</p>
           <ul class="dotlist">
-            <li>Spec work comes first, so the estimate comes from real requirements, not a guess</li>
-            <li>Then I quote the build as one fixed fee, built by me or my trusted subcontractors</li>
-            <li>Small builds and automations can often combine both in one fee</li>
+            <li>Spec work comes first, a fixed $1,200 to $1,500 depending on complexity, so the estimate comes from real requirements, not a guess</li>
+            <li>Then I quote the build as one fixed fee, built by me or my trusted subcontractors, or you can shop it out</li>
+            <li>Small builds and automations for existing businesses can often combine both in one fee</li>
+            <li>Builds start from about $5,000 for a feature or workflow, and about $13,000 for a first version built in phases</li>
           </ul>
           <p class="price"><span class="from">From about</span><strong>$1,250</strong></p>
         </article>
@@ -338,6 +345,24 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
             <li>Each build is a fixed-fee project you sign off on before it starts</li>
           </ul>
           <p class="price"><span class="from">Starts at</span><strong>$1,500 a month</strong><span class="plus">plus project fees</span></p>
+        </article>
+      </div>
+      <div class="packages-head">
+        <p class="eyebrow">Retainer packages</p>
+        <h3 class="h2">A technical partner, as involved as you need</h3>
+      </div>
+      <div class="tracks packages">
+        <article class="track">
+          <h3>Embedded technical partner</h3>
+          <p class="pprice">$2,500 to $6,250 a month</p>
+          <p class="punit">An estimated 10 to 25 hours a month, at $250 an hour</p>
+          <p>I&rsquo;m embedded with your team and driving the technical side, as your fractional CTO if that&rsquo;s what you want.</p>
+        </article>
+        <article class="track plum">
+          <h3>Advisory</h3>
+          <p class="pprice">$1,500 a month</p>
+          <p class="punit">For up to 6 hours</p>
+          <p>Technical advice, decision guidance, and oversight of your development work if desired, in weekly or biweekly sessions plus messages in between.</p>
         </article>
       </div>
       <p class="tracks-note muted">Software teams also bring me in as an engineering adviser on priorities, hiring and process.</p>
@@ -428,7 +453,8 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
     <div class="closing">
       <p class="eyebrow">Work with me</p>
       <h2 class="h2">Let&rsquo;s talk about what you&rsquo;re building<span class="end">.</span></h2>
-      <p>Book a call and tell me where things stand. We&rsquo;ll work out which way of working fits.</p>
+      <p>Book a call and tell me where things stand. We&rsquo;ll work out the right partnership, together.</p>
+      <p class="avail">1 to 2 retainer spots open in February</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a>
         <a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">kelly@kellyanlas.com</a>
