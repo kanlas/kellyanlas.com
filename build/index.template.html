@@ -205,6 +205,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
 .closing .h2 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.12; font-weight: 400; letter-spacing: -.5px; max-width: 16em; }
 .closing .h2 .end { color: var(--plum-light); }
 .closing p { margin: var(--space-4) 0 var(--space-8); max-width: 52ch; color: #e8e2d9; }
+.closing p.avail { margin-top: calc(-1 * var(--space-4)); font-weight: 600; color: #8fd6d1; }
 .footer { margin-top: var(--space-16); padding-top: var(--space-6); border-top: 1px solid rgba(251,248,243,.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); color: #c9d6d4; }
 .footer nav { display: flex; gap: var(--space-6); }
 .footer a { color: var(--ink-on-deep); }
@@ -262,7 +263,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
       <div class="hero-text">
       <p class="eyebrow">Technical partner &amp; engineering adviser</p>
       <h1 class="display long">Untangling your ideas and systems into a clear plan and working software.</h1>
-      <p class="lede">For founders and established businesses. I lead both product and tech, so we build only what&rsquo;s truly worth building.</p>
+      <p class="lede">For founders and established businesses. I lead both product and tech, so we build only what&rsquo;s truly worth building. Think tech doula for the guidance, and midwife for getting it built and live.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a>
         <a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">Email me</a>
@@ -289,7 +290,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
       <div class="two">
         <div class="item">
           <h3 class="h3">Founders</h3>
-          <p>I help you turn your idea into a first version customers can use, and get it in front of them.</p>
+          <p>I build your product with you and get it in front of customers.</p>
         </div>
         <div class="item">
           <h3 class="h3">Established businesses</h3>
@@ -310,34 +311,31 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
         <article class="track">
           <p class="num" aria-hidden="true">1</p>
           <h3>Retainer</h3>
-          <p>From weekly advisory sessions to an embedded fractional CTO driving tech for you.</p>
+          <p>Technical and product leadership, a partner and a builder all in one. Call it a fractional CTO if you choose.</p>
           <ul class="dotlist">
-            <li>Around 5 hours a month of technical advice, decision guidance and oversight of your development work if you want it</li>
-            <li>Weekly or biweekly sessions, plus messages in between</li>
-            <li>Need more? I can embed with your team as your fractional CTO</li>
+            <li>I&rsquo;m embedded with your team, leading the product and tech side and building alongside you</li>
           </ul>
-          <p class="price"><span class="from">Starts at</span><strong>$1,500 a month</strong></p>
+          <p class="price"><span class="from">Starts at</span><strong>$2,500 a month</strong><span class="plus">Need a lighter touch? Advisory is $1,500 a month for up to 6 hours.</span></p>
         </article>
         <article class="track">
           <p class="num" aria-hidden="true">2</p>
           <h3>Project</h3>
-          <p>Spec work first, then working software built for one fixed fee.</p>
+          <p>Spec work first, then a fixed-fee build.</p>
           <ul class="dotlist">
-            <li>Spec work comes first, so the estimate comes from real requirements, not a guess</li>
-            <li>Then I quote the build as one fixed fee, built by me or my trusted subcontractors</li>
-            <li>Small builds and automations can often combine both in one fee</li>
+            <li>The spec gives us real requirements, so the estimate isn&rsquo;t a guess</li>
+            <li>The build is quoted from what the spec shows, as one fixed fee</li>
           </ul>
-          <p class="price"><span class="from">From about</span><strong>$1,250</strong></p>
+          <p class="price"><span class="from">Specs start around</span><strong>$1,200</strong><span class="plus">then a fixed-fee build, priced from the spec</span></p>
         </article>
         <article class="track">
           <p class="num" aria-hidden="true">3</p>
           <h3>Retainer plus projects</h3>
-          <p>Ongoing advice, with builds quoted as projects when they come up.</p>
+          <p>Your retainer, with bigger builds quoted as fixed-fee projects when they come up.</p>
           <ul class="dotlist">
             <li>Spec work is part of your retainer</li>
             <li>Each build is a fixed-fee project you sign off on before it starts</li>
           </ul>
-          <p class="price"><span class="from">Starts at</span><strong>$1,500 a month</strong><span class="plus">plus project fees</span></p>
+          <p class="price"><strong>Embedded support, plus fixed-fee builds when you want to ship fast</strong></p>
         </article>
       </div>
       <p class="tracks-note muted">Software teams also bring me in as an engineering adviser on priorities, hiring and process.</p>
@@ -370,7 +368,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
         <blockquote>&ldquo;Kelly brings deep technical expertise and takes the time to understand our industry and what we&rsquo;re trying to solve. She&rsquo;s invested in Bowlyn and in me as a founder, and I feel that in how she shows up and thinks through decisions with me. I couldn&rsquo;t imagine doing this without her.&rdquo;</blockquote>
           <figcaption>Megan <span>&middot; Founder, Bowlyn</span></figcaption>
         <div class="second">
-          <blockquote>&ldquo;[Kelly is capable of] executing on a 20% baked plan.&rdquo;</blockquote>
+          <blockquote>&ldquo;[Kelly is] good at executing on a 20% baked plan.&rdquo;</blockquote>
         <figcaption>Elsie <span>&middot; Co-founder, Resilian</span></figcaption>
         </div>
       </figure>
@@ -391,7 +389,7 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
         </div>
         <div class="copy">
           <p>Our first conversation will feel like our fiftieth. Wherever your complexity lies, in your tech or your head, I&rsquo;ll get it and we&rsquo;ll give it words.</p>
-          <p>Think tech doula for the guidance, and midwife for getting it built and live. My favorite work is software that makes people&rsquo;s work easier and faster.</p>
+          <p>My favorite work is software that makes people&rsquo;s work easier and faster.</p>
           <p>I&rsquo;m also the technical co-founder of Resilian, which runs executive crisis exercises, and I built teda.video, a video platform that matches people into breakout rooms. Before going independent, I led engineering teams in fintech for over 12 years.</p>
         </div>
       </div>
@@ -428,7 +426,8 @@ section { padding: calc(var(--space-12) + var(--space-8)) 0; }
     <div class="closing">
       <p class="eyebrow">Work with me</p>
       <h2 class="h2">Let&rsquo;s talk about what you&rsquo;re building<span class="end">.</span></h2>
-      <p>Book a call and tell me where things stand. We&rsquo;ll work out which way of working fits.</p>
+      <p>Book a call and tell me where things stand. We&rsquo;ll work out the right partnership, together.</p>
+      <p class="avail">1 to 2 retainer spots open in February</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://book.kellyanlas.com">Book a call</a>
         <a class="btn btn-secondary" href="mailto:kelly@kellyanlas.com">kelly@kellyanlas.com</a>
